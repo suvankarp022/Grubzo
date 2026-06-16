@@ -1,0 +1,4 @@
+suvankarp022_db_user
+Yl0P7fHEc3mdquZq
+
+mongodb+srv://suvankarp022_db_user:Yl0P7fHEc3mdquZq@cluster0.0rxvzbo.mongodb.net/
